@@ -1,0 +1,4 @@
+CompileFlags:
+  Add: 
+    - -I/usr/lib/modules/6.18.18-1-MANJARO/build/include
+    - -I/usr/lib/modules/6.18.18-1-MANJARO/build/arch/x86/include/generated
